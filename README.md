@@ -88,6 +88,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 - [Frosh Platform Share Basket >6.4](https://github.com/FriendsOfShopware/FroshPlatformShareBasket)
 - [Two Factor Auth 2FA >6.x](https://github.com/runelaenen/shopware6-two-factor-auth)
 - [Passkey / WebAuthn login >6.7](https://github.com/actualizer/ActPasskey) (Passwordless login for storefront customers and admin users, with usernameless sign-in, self-service passkey management and multi-domain support.)
+- [Emporiqa AI chat >6.6](https://github.com/emporiqa/shopware) (AI shop chat that answers shoppers from the shop's own catalog and CMS pages, adds to the cart in the chat and shows order status; anyone on the team can take over a chat. Free MIT plugin; the Emporiqa service behind it is paid per conversation.)
 
 ### Marketing
 - [Search Results Insights Plugin >6.6](https://github.com/sidworks-dev/sw-plugin-search-results)
