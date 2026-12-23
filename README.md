@@ -88,6 +88,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 - [Frosh Platform Share Basket >6.4](https://github.com/FriendsOfShopware/FroshPlatformShareBasket)
 - [Two Factor Auth 2FA >6.x](https://github.com/runelaenen/shopware6-two-factor-auth)
 - [Passkey / WebAuthn login >6.7](https://github.com/actualizer/ActPasskey) (Passwordless login for storefront customers and admin users, with usernameless sign-in, self-service passkey management and multi-domain support.)
+- [Plandalf Checkout >6.6](https://github.com/plandalf/plandalf-shopware) (Shopping Experiences elements for buy buttons, checkouts on the page and deadline timers. Needs a Plandalf account.)
 
 ### Marketing
 - [Search Results Insights Plugin >6.6](https://github.com/sidworks-dev/sw-plugin-search-results)
