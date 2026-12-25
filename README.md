@@ -103,6 +103,7 @@ Awesome Shopware 6 plugins, resources, themes, etc
 - [CMS Scaffolding >6.x](https://github.com/Shape-and-Shift/shopware-cms-generator) (Generate a CMS element or block scaffolding within seconds)
 - [Template inspector for Shopware 6](https://github.com/sidworks-dev/sw-plugin-devtools) (Instantly reveals the exact Twig source behind any storefront element and opens it in your IDE with one click.)
 - [Composer file patcher](https://github.com/sidworks-dev/composer-patcher)
+- [XRechnung 3.0.2 & ZUGFeRD 2.3 PHP Pre-Check Validator >6.x](https://github.com/Liebreich-Software/xrechnung-zugferd-php) (Zero-dependency, zero-egress PHP 8.1+ library and CLI for local EN 16931 / XRechnung 3.0.2 / ZUGFeRD 2.3 PDF/A-3 invoice pre-checks with exact integer-cent math, Leitweg-ID/IBAN Mod-97 checks, and a ready-to-use Shopware 6 Symfony subscriber.)
 
 ### PhpStorm plugins for working with Shopware 6
 - [Symfony Support](https://plugins.jetbrains.com/plugin/7219-symfony-support)
