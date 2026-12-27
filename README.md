@@ -147,3 +147,4 @@ Awesome Shopware 6 plugins, resources, themes, etc
 - [How To Create A Custom Theme In Shopware 6](https://www.bay20.com/how-to-create-a-custom-theme-in-shopware6/)
 - [Shopware 6: Theme-Entwicklung (German)](https://www.digitalmanufaktur.com/blog/shopware-6-theme-entwicklung)
 - [Shopware 6: Theme Plugins (German)](https://www.the-cake-shop.de/shopware-6-theme-plugins/)
+- [Hosting check: compare PHP, database and memory limit with the Shopware requirements 6.5 - 6.7](https://eonfoundry.dev/en/tools/hosting-check)
